@@ -6,9 +6,9 @@
 
 | 手机端 | 图层面板 | 摄像头图层 |
 | --- | --- | --- |
-| ![手机端界面](docs/screenshot-mobile.png) | ![图层面板](docs/screenshot-layers.png) | ![摄像头图层](docs/screenshot-webcams.png) |
+| ![手机端界面](docs/screenshot-mobile.png) | ![图层面板](docs/screenshot-layers.jpg) | ![摄像头图层](docs/screenshot-webcams.png) |
 
-> 截图待更新为当前版本（2026-12-13 蜂窝热力图版）后替换。
+> 图层面板为 2026-12-13 当前版本真实截图；其余截图待逐层实拍替换。
 
 ## 功能列表
 
